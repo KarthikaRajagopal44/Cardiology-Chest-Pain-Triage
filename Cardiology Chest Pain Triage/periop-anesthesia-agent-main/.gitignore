@@ -1,0 +1,35 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local app data
+data/*.sqlite
+data/*.sqlite-*
+uploads/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+agent_config.yaml
+
+# Logs
+*.log
+npm-debug.log*
+uvicorn.log
+
+# Eval outputs
+backend/app/evals/results/*.json

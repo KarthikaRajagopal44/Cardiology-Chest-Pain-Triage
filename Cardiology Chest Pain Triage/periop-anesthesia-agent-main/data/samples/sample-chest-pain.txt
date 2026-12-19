@@ -1,0 +1,10 @@
+Synthetic clinician-facing chest pain case. All values are fictional and for software demonstration only.
+Patient: 62 years old, male.
+Chief complaint: central chest pressure for about 45 minutes, began while walking, with shortness of breath and sweating; discomfort described as radiating to the left arm.
+History: hypertension, type 2 diabetes, hyperlipidemia, former smoker. No documented prior myocardial infarction.
+Current medications listed in source: losartan, metformin, atorvastatin. Allergy status not recorded.
+Vital signs at 14:10: blood pressure 148/88 mmHg, heart rate 104 bpm, respiratory rate 20/min, oxygen saturation 97% on room air.
+ECG at 14:12: sinus tachycardia, HR 104 bpm, horizontal ST depression in leads V4-V6; source text only, original tracing not attached.
+High-sensitivity troponin I: 12 ng/L, sample at 14:15. Local assay reference range and repeat sample are not included in this synthetic excerpt.
+Creatinine: 92 umol/L. Potassium: 4.1 mmol/L. Glucose: 9.8 mmol/L.
+Documentation gaps: symptom resolution/status, repeat vital signs, prior ECG comparison, assay-specific troponin reference range and serial values, family history, and clinician assessment.
